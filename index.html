@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <title>Şifrelenmiş yazıları çözmek | Arda ÇAKIR</title>
+</head>
+
+<body>
+  <div class="container">
+    <h1>🔐 Yazı Çözücü v1.0</h1>
+
+    <textarea id="cipherInput" placeholder="Metni buraya yazın..."></textarea>
+
+    <select id="algoSelect">
+      <option value="base64">Base64</option>
+      <option value="caesar">Sezar Şifresi (Anahtar: 3)</option>
+      <option value="reverse">Ters Çevirme</option>
+      <option value="binary">İkili Kod</option>
+      <option value="morse">Morse Kodu</option>
+    </select>
+
+    <div class="actions">
+      <button type="button" onclick="islemYap('sifrele')">🔒 Şifrele</button>
+      <button type="button" onclick="islemYap('coz')">🔓 Şifreyi Çöz</button>
+    </div>
+
+    <h3>Sonuç:</h3>
+    <div id="resultOutput" aria-live="polite"></div>
+  </div>
+  <footer>
+    <div class="footer-content">
+      <p>💻Developed by Arda ÇAKIR</p>
+    </div>
+  </footer>
+</body>
+
+
+</html>
